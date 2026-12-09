@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>वैध मनोज कुमार - आयुर्वेदिक देशी दवाईयाँ | गजरौला शिव, बिजनौर</title>
+  <meta name="description" content="वैध मनोज कुमार - आयुर्वेदिक देशी दवाईयाँ। खाँसी, बवासीर, गठिया, पथरी, गैस, ल्यूकोरिया, बच्चेदानी की गाँठ व स्त्री-पुरुष के गुप्त रोगों का इलाज। गजरौला शिव, जिला बिजनौर। संपर्क: 9690469871">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #1f6a4a;
+      --green-dark: #134232;
+      --green-deep: #0f3327;
+      --green-soft: #edf7f2;
+      --gold: #c89a3a;
+      --gold-soft: #fbf6ea;
+      --saffron: #c47a1a;
+      --saffron-soft: #fff8eb;
+      --maroon: #6f2f1f;
+      --cream: #f8f6f1;
+      --paper: #ffffff;
+      --text: #24312b;
+      --muted: #66756d;
+      --line: #e3e8e4;
+      --shadow: 0 10px 30px rgba(19, 66, 50, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top bar */
+    .topbar {
+      background: linear-gradient(90deg, #102f25 0%, #1a4a39 60%, #2a5a3f 100%);
+      color: #e8f2ec;
+      font-size: 0.86rem;
+      padding: 10px 0;
+      letter-spacing: 0.01em;
+    }
+    .topbar-inner {
+      display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .topbar a { color: #f5dea2; font-weight: 700; }
+    .topbar-left { display: flex; gap: 18px; flex-wrap: wrap; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(19,66,50,0.08);
+      box-shadow: 0 2px 12px rgba(19,66,50,0.04);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: linear-gradient(135deg, #d4a94a 0%, #b07a1f 100%);
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-size: 1.45rem; box-shadow: 0 8px 20px rgba(176,122,31,0.28); flex-shrink: 0;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    .brand-name { font-weight: 800; font-size: 1.22rem; color: var(--green-dark); line-height: 1.2; letter-spacing: 0.01em; }
+    .brand-sub { font-size: 0.78rem; color: #6b7c73; margin-top: 2px; font-weight: 500; }
+    .nav-links { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; }
+    .nav-links a { color: #43524b; font-weight: 600; font-size: 0.92rem; position: relative; }
+    .nav-links a:hover { color: var(--green); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; justify-content: center;
+      padding: 13px 24px; border-radius: 12px;
+      font-weight: 700; font-size: 0.95rem; border: none; cursor: pointer;
+      transition: transform 0.12s, box-shadow 0.2s, background 0.2s, border-color 0.2s;
+      font-family: inherit; text-align: center;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #1f6a4a 0%, #16533b 100%); color: #fff;
+      box-shadow: 0 8px 20px rgba(22,83,59,0.28);
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, #1a5c40 0%, #124732 100%); }
+    .btn-saffron {
+      background: linear-gradient(135deg, #d39a3a 0%, #b7771b 100%); color: #fff;
+      box-shadow: 0 8px 20px rgba(183,119,27,0.28);
+    }
+    .btn-saffron:hover { background: linear-gradient(135deg, #c78d2f 0%, #a86816 100%); }
+    .btn-outline {
+      background: rgba(255,255,255,0.7); color: var(--green-dark);
+      border: 1.5px solid #b9cdc2;
+      box-shadow: 0 2px 8px rgba(19,66,50,0.04);
+    }
+    .btn-outline:hover { background: #f3f8f5; border-color: #8fb3a0; }
+    .btn-small { padding: 9px 16px; font-size: 0.86rem; }
+    .menu-toggle { display: none; background: none; border: 1px solid var(--line); padding: 8px 10px; border-radius: 8px; font-size: 1.2rem; cursor: pointer; color: var(--text); font-family: inherit; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+      background:
+        radial-gradient(ellipse 60% 70% at 85% 20%, rgba(212,169,74,0.18) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 50% at 10% 80%, rgba(31,106,74,0.08) 0%, transparent 60%),
+        linear-gradient(180deg, #f6f4ee 0%, #fbfaf7 45%, #f3f7f4 100%);
+      border-bottom: 1px solid #e6ebe7;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: -120px; right: -80px;
+      width: 340px; height: 340px; border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(212,169,74,0.18), rgba(212,169,74,0.02));
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: center;
+    }
+    .mantra {
+      font-family: 'Tiro Devanagari Hindi', serif;
+      color: #a06a1a; font-size: 1.2rem; margin-bottom: 16px;
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 8px 16px; background: rgba(255,248,235,0.9);
+      border: 1px solid #ecdcae; border-radius: 999px;
+    }
+    .mantra::before, .mantra::after { content: '✦'; font-size: 0.7rem; color: #d4a94a; }
+    .hero h1 {
+      font-size: 3rem; line-height: 1.15; color: #143d30; margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+    .hero .subtitle {
+      font-size: 1.2rem; color: #8a5a18; font-weight: 700; margin-bottom: 18px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .hero .subtitle::before {
+      content: ''; display: inline-block; width: 28px; height: 3px;
+      background: linear-gradient(90deg, #d4a94a, #1f6a4a); border-radius: 3px;
+    }
+    .hero p.lead {
+      font-size: 1.05rem; color: #5a655f; margin-bottom: 28px; max-width: 580px; line-height: 1.85;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 22px; }
+    .hero-points { display: flex; gap: 10px; flex-wrap: wrap; }
+    .pill {
+      background: #ffffff; border: 1px solid #dbe7e1; color: #3f5a4f;
+      padding: 8px 14px; border-radius: 999px; font-size: 0.83rem; font-weight: 600;
+      box-shadow: 0 2px 6px rgba(19,66,50,0.04);
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fbfdfb 100%);
+      border: 1px solid #dbe7e0;
+      border-radius: 24px; padding: 30px;
+      box-shadow: 0 20px 50px rgba(19, 66, 50, 0.10), 0 2px 6px rgba(19,66,50,0.04);
+      position: relative;
+    }
+    .hero-card::before {
+      content: ''; position: absolute; top: 0; left: 24px; right: 24px; height: 4px;
+      background: linear-gradient(90deg, #1f6a4a, #d4a94a, #1f6a4a);
+      border-radius: 0 0 4px 4px;
+    }
+    .hero-card .om {
+      position: absolute; top: 20px; right: 24px;
+      font-size: 3.4rem; color: #e8efe9; line-height: 1;
+      font-family: 'Tiro Devanagari Hindi', serif;
+    }
+    .hero-card h3 { color: #6b7c73; font-size: 0.82rem; margin-bottom: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+    .hero-card .name { font-size: 1.7rem; font-weight: 800; color: #173f31; margin-bottom: 4px; }
+    .hero-card .role { color: #8a6a2a; margin-bottom: 20px; font-size: 0.96rem; font-weight: 600; }
+    .info-row {
+      display: flex; gap: 14px; padding: 13px 0; border-top: 1px solid #edf1ee; align-items: flex-start;
+    }
+    .info-icon {
+      width: 40px; height: 40px; background: linear-gradient(180deg, #f0f7f4, #e8f2ec); color: var(--green);
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; font-size: 1.05rem; border: 1px solid #dceae3;
+    }
+    .info-label { font-size: 0.76rem; color: #7a8781; margin-bottom: 2px; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; }
+    .info-value { font-weight: 600; color: #2a3833; font-size: 0.97rem; word-break: break-word; }
+    .info-value a { color: #16533b; text-decoration: none; border-bottom: 1px solid #b9d4c7; }
+    .timing-badge {
+      margin-top: 18px; background: linear-gradient(135deg, #fffaf0, #fbf3dd); border: 1px solid #ecdcae;
+      color: #7a5312; padding: 14px 16px; border-radius: 14px; font-size: 0.9rem; font-weight: 600;
+      line-height: 1.7;
+    }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    .section-head { text-align: center; margin-bottom: 44px; }
+    .section-label {
+      color: #a06a1a; font-weight: 800; font-size: 0.78rem;
+      letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;
+      display: inline-block;
+    }
+    .section-head h2 { font-size: 2.1rem; color: #163f31; margin-bottom: 12px; line-height: 1.3; letter-spacing: -0.01em; }
+    .section-head p { color: #66756d; max-width: 680px; margin: 0 auto; font-size: 1rem; line-height: 1.8; }
+    .divider {
+      width: 72px; height: 4px; background: linear-gradient(90deg, #d4a94a, #1f6a4a);
+      border-radius: 4px; margin: 16px auto 0;
+    }
+    /* Treatments */
+    .treatments { background: #ffffff; border-top: 1px solid #e6ebe7; border-bottom: 1px solid #e6ebe7; }
+    .treat-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px;
+    }
+    .treat-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fbfdfb 100%);
+      border: 1px solid #e3eae6; border-radius: 16px;
+      padding: 18px 16px; display: flex; gap: 14px; align-items: flex-start;
+      transition: transform 0.18s, box-shadow 0.2s, border-color 0.2s;
+      box-shadow: 0 2px 6px rgba(19,66,50,0.03);
+    }
+    .treat-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(19,66,50,0.08); border-color: #cfe0d6; }
+    .treat-icon {
+      width: 44px; height: 44px; background: linear-gradient(180deg, #f0f8f4, #e6f1eb); color: #1f6a4a;
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; flex-shrink: 0; border: 1px solid #d8e8df;
+    }
+    .treat-card h3 { font-size: 0.96rem; color: #2f3f39; line-height: 1.5; font-weight: 600; }
+    .treat-note {
+      margin-top: 30px; background: linear-gradient(135deg, #fffaf0, #fbf4e3); border: 1px solid #ecdcae;
+      border-radius: 16px; padding: 20px 24px; color: #6f4f16;
+      font-size: 0.96rem; line-height: 1.85; box-shadow: 0 4px 12px rgba(176,122,31,0.06);
+    }
+    .treat-note strong { color: #7a5312; }
+
+    /* Special */
+    .special-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .special-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fbfdfb 100%);
+      border: 1px solid #e2e9e5; border-radius: 20px;
+      padding: 32px 24px; text-align: center;
+      box-shadow: 0 4px 14px rgba(19,66,50,0.04);
+      transition: transform 0.18s, box-shadow 0.2s;
+    }
+    .special-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(19,66,50,0.08); }
+    .special-icon {
+      width: 68px; height: 68px; margin: 0 auto 18px; border-radius: 20px;
+      background: linear-gradient(180deg, #fff8e8, #f9efd4); color: #b7771b;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem; border: 1px solid #f0e2bf;
+    }
+    .special-card h3 { font-size: 1.1rem; color: #173f31; margin-bottom: 10px; }
+    .special-card p { color: #66756d; font-size: 0.92rem; line-height: 1.75; }
+
+    /* About / Trust */
+    .about { background: linear-gradient(180deg, #f3f6f4 0%, #eef3f0 100%); border-top: 1px solid #e3e9e5; border-bottom: 1px solid #e3e9e5; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: stretch; }
+    .about-card {
+      background: #ffffff; border: 1px solid #e2e9e5; border-radius: 22px; padding: 32px;
+      box-shadow: 0 6px 20px rgba(19,66,50,0.05);
+    }
+    .about-card h3 { font-size: 1.4rem; color: #173f31; margin-bottom: 14px; }
+    .about-card p { color: #5a6660; margin-bottom: 12px; line-height: 1.85; }
+    .about-card p:last-child { margin-bottom: 0; }
+    .check-list { list-style: none; margin-top: 8px; }
+    .check-list li { padding: 10px 0; display: flex; gap: 12px; align-items: flex-start; color: #3f4d47; border-bottom: 1px solid #edf1ee; }
+    .check-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .check { color: #1f6a4a; font-weight: 800; flex-shrink: 0; margin-top: 1px; }
+    .highlight-box {
+      background: linear-gradient(160deg, #153f31 0%, #1f5f48 55%, #2a6a52 100%);
+      color: #fff; border-radius: 22px; padding: 34px;
+      display: flex; flex-direction: column; justify-content: center;
+      box-shadow: 0 16px 40px rgba(19,66,50,0.22);
+      position: relative; overflow: hidden;
+    }
+    .highlight-box::after {
+      content: 'ॐ'; position: absolute; right: 18px; bottom: 10px;
+      font-size: 7rem; color: rgba(255,255,255,0.04); font-family: 'Tiro Devanagari Hindi', serif; line-height: 1;
+    }
+    .highlight-box .big { font-family: 'Tiro Devanagari Hindi', serif; font-size: 1.75rem; line-height: 1.7; margin-bottom: 16px; color: #f6e7b2; }
+    .highlight-box p { color: #d7e8df; margin-bottom: 20px; font-size: 0.98rem; line-height: 1.8; }
+    .highlight-points { display: flex; flex-direction: column; gap: 12px; }
+    .highlight-point { display: flex; gap: 10px; align-items: flex-start; color: #eef7f2; font-size: 0.95rem; }
+    .hp-icon { color: #f0d47a; flex-shrink: 0; }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .contact-card {
+      background: #ffffff; border: 1px solid #e2e9e5; border-radius: 22px; padding: 30px;
+      box-shadow: 0 6px 20px rgba(19,66,50,0.05);
+    }
+    .contact-card h3 { font-size: 1.3rem; color: #173f31; margin-bottom: 18px; }
+    .contact-item { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #edf1ee; align-items: flex-start; }
+    .contact-item:last-of-type { border-bottom: none; }
+    .c-icon {
+      width: 44px; height: 44px; background: linear-gradient(180deg, #f0f7f4, #e8f2ec); color: #1f6a4a;
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.15rem; flex-shrink: 0; border: 1px solid #dceae3;
+    }
+    .c-label { font-size: 0.76rem; color: #7a8781; margin-bottom: 2px; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; }
+    .c-value { font-weight: 600; color: #2a3833; word-break: break-word; }
+    .c-value a { color: #16533b; border-bottom: 1px solid #b9d4c7; }
+    .contact-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+    .note-box {
+      margin-top: 20px; padding: 16px 18px; background: linear-gradient(135deg, #fffaf0, #fbf4e3); border: 1px solid #ecdcae;
+      border-radius: 14px; color: #6f4f16; font-size: 0.9rem; line-height: 1.75;
+    }
+    .day-big {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, #fffaf0, #fbf4e3); border: 1px solid #ecdcae; color: #7a5312;
+      padding: 14px 18px; border-radius: 14px; font-weight: 700; font-size: 1rem;
+      margin-bottom: 18px; box-shadow: 0 2px 8px rgba(176,122,31,0.06);
+    }
+    .map-placeholder {
+      background: linear-gradient(180deg, #f6f9f7 0%, #f0f5f2 100%);
+      border: 1px solid #d7e5dd; border-radius: 18px;
+      padding: 32px; text-align: center; min-height: 240px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+    }
+    .map-placeholder .pin { font-size: 2.8rem; filter: drop-shadow(0 6px 10px rgba(19,66,50,0.15)); }
+    .map-placeholder h4 { color: #173f31; font-size: 1.12rem; }
+    .map-placeholder p { color: #66756d; font-size: 0.92rem; max-width: 300px; }
+    .disclaimer {
+      margin-top: 20px; font-size: 0.8rem; color: #6b7570; line-height: 1.75;
+      padding: 14px 16px; background: #f7f8f7; border-radius: 12px; border: 1px solid #e7ebe8;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(180deg, #163d30 0%, #102e24 100%);
+      color: #d7e7df; padding: 48px 0 24px;
+    }
+    .footer-grid { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 24px; }
+    .footer-brand { font-size: 1.3rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
+    .footer-mantra { font-family: 'Tiro Devanagari Hindi', serif; color: #f3d68a; margin-bottom: 10px; font-size: 1.05rem; }
+    .footer-about { max-width: 360px; font-size: 0.92rem; line-height: 1.8; color: #cfe0cf; }
+    .footer-col h4 { color: #fff; margin-bottom: 12px; font-size: 1rem; }
+    .footer-col p, .footer-col a { font-size: 0.9rem; display: block; margin-bottom: 8px; color: #dcebdc; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px;
+      display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      font-size: 0.84rem; color: #a9c5b8;
+    }
+
+    /* Floating call */
+    .call-float {
+      position: fixed; right: 18px; bottom: 18px; z-index: 60;
+      background: linear-gradient(135deg, #1f8a5b, #16704a); color: #fff; padding: 14px 22px; border-radius: 999px;
+      font-weight: 700; box-shadow: 0 12px 28px rgba(22,112,74,0.35);
+      display: flex; align-items: center; gap: 8px; font-size: 0.95rem;
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    .call-float:hover { background: linear-gradient(135deg, #1a7a50, #135f40); transform: translateY(-2px); }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .special-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2.2rem; }
+    }
+    @media (max-width: 700px) {
+      .menu-toggle { display: block; }
+      .nav-links {
+        display: none; width: 100%; flex-direction: column; align-items: flex-start;
+        padding: 10px 0 6px; gap: 12px;
+      }
+      .nav-links.open { display: flex; }
+      .nav { flex-wrap: wrap; }
+      .hero { padding: 40px 0 36px; }
+      .hero h1 { font-size: 1.95rem; }
+      section { padding: 50px 0; }
+      .section-head h2 { font-size: 1.7rem; }
+      .footer-grid { flex-direction: column; }
+      .topbar-inner { flex-direction: column; align-items: flex-start; }
+      .call-float span.hide-mobile { display: none; }
+      .call-float { padding: 14px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <span>📍 गजरौला शिव, जिला बिजनौर</span>
+          <span>🗓️ शुक्रवार: सुबह 10:00 बजे - शाम 5:00 बजे</span>
+        </div>
+        <div>📞 <a href="tel:+919690469871">9690469871</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="#home">
+          <span class="brand-mark">🌿</span>
+          <div>
+            <div class="brand-name">वैध मनोज कुमार</div>
+            <div class="brand-sub">आयुर्वेदिक देशी दवाईयाँ</div>
+          </div>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="मेनू खोलें" aria-expanded="false">☰</button>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">होम</a>
+          <a href="#ilaj">इलाज</a>
+          <a href="#about">परिचय</a>
+          <a href="#contact" class="btn btn-primary btn-small">📞 संपर्क करें</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="mantra">॥ जय श्री बालाजी महाराज ॥</div>
+          <h1>वैध मनोज कुमार</h1>
+          <p class="subtitle">आयुर्वेदिक देशी दवाईयाँ</p>
+          <p class="lead">पुराने से पुराने रोगों का आयुर्वेदिक देशी दवाईयों से इलाज। स्त्री एवं पुरुष के सभी गुप्त रोगों का विश्वासपूर्वक उपचार किया जाता है।</p>
+          <div class="hero-actions">
+            <a href="tel:+919690469871" class="btn btn-saffron">📞 अभी कॉल करें</a>
+            <a href="https://wa.me/919690469871?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B5%E0%A5%88%E0%A4%A7%20%E0%A4%AE%E0%A4%A8%E0%A5%8B%E0%A4%9C%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%BF%E0%A4%95%20%E0%A4%89%E0%A4%AA%E0%A4%9A%E0%A4%BE%E0%A4%B0/%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4%20%E0%A4%95%E0%A5%83%E0%A4%AA%E0%A4%AF%E0%A4%BE%20%E0%A4%89%E0%A4%9A%E0%A4%BF%E0%A4%A4%20%E0%A4%B8%E0%A4%AE%E0%A4%AF%20%E0%A4%AC%E0%A4%A4%E0%A4%BE%E0%A4%8F%E0%A4%82%E0%A5%A4" class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp करें</a>
+          </div>
+          <div class="hero-points">
+            <span class="pill">🌿 देशी आयुर्वेदिक</span>
+            <span class="pill">🤝 विश्वासपूर्वक इलाज</span>
+            <span class="pill">📍 गजरौला शिव, बिजनौर</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="om">ॐ</div>
+          <h3>संपर्क करें</h3>
+          <div class="name">वैध मनोज कुमार</div>
+          <div class="role">आयुर्वेदिक देशी दवाईयाँ</div>
+
+          <div class="info-row">
+            <div class="info-icon">📞</div>
+            <div>
+              <div class="info-label">मोबाइल नंबर</div>
+              <div class="info-value"><a href="tel:+919690469871">9690469871</a></div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">📍</div>
+            <div>
+              <div class="info-label">पता</div>
+              <div class="info-value">गजरौला शिव, जिला बिजनौर (उ.प्र.)</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">🗓️</div>
+            <div>
+              <div class="info-label">मिलने का दिन व समय</div>
+              <div class="info-value">शुक्रवार, सुबह 10:00 बजे - शाम 5:00 बजे</div>
+            </div>
+          </div>
+
+          <div class="timing-badge">🕉️ शुक्रवार को सुबह 10:00 बजे से शाम 5:00 बजे तक मिलें — उचित परामर्श के लिए पहले कॉल करें।</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Treatments -->
+  <section class="treatments" id="ilaj">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">हमारा उपचार</p>
+        <h2>इन रोगों का इलाज किया जाता है</h2>
+        <p>आयुर्वेदिक देशी दवाईयों द्वारा निम्न समस्याओं का उपचार किया जाता है।</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="treat-grid">
+        <div class="treat-card"><div class="treat-icon">🌬️</div><h3>खाँसी व नज़ला</h3></div>
+        <div class="treat-card"><div class="treat-icon">🩺</div><h3>बवासीर</h3></div>
+        <div class="treat-card"><div class="treat-icon">😮‍💨</div><h3>साँस फूलना</h3></div>
+        <div class="treat-card"><div class="treat-icon">🤧</div><h3>पीत एलर्जी</h3></div>
+        <div class="treat-card"><div class="treat-icon">🪨</div><h3>पथरी</h3></div>
+        <div class="treat-card"><div class="treat-icon">💪</div><h3>बाँह/बाय का दर्द</h3></div>
+        <div class="treat-card"><div class="treat-icon">🦴</div><h3>गठिया का दर्द</h3></div>
+        <div class="treat-card"><div class="treat-icon">🚫</div><h3>शराब छुड़ाना</h3></div>
+        <div class="treat-card"><div class="treat-icon">🔥</div><h3>गैस बनना</h3></div>
+        <div class="treat-card"><div class="treat-icon">🍽️</div><h3>भूख न लगना</h3></div>
+        <div class="treat-card"><div class="treat-icon">⚖️</div><h3>घट जाना (वज़न/कमज़ोरी)</h3></div>
+        <div class="treat-card"><div class="treat-icon">🌙</div><h3>स्वप्न दोष</h3></div>
+        <div class="treat-card"><div class="treat-icon">💪</div><h3>मर्दाना ताकत</h3></div>
+        <div class="treat-card"><div class="treat-icon">🌸</div><h3>ल्यूकोरिया (सफेद पानी)</h3></div>
+        <div class="treat-card"><div class="treat-icon">⚡</div><h3>दौरे</h3></div>
+        <div class="treat-card"><div class="treat-icon">🩹</div><h3>बच्चेदानी की गाँठ का इलाज</h3></div>
+        <div class="treat-card"><div class="treat-icon">🤰</div><h3>गर्भ ठहरने का इलाज</h3></div>
+        <div class="treat-card"><div class="treat-icon">🔒</div><h3>स्त्री-पुरुष के सभी गुप्त रोग</h3></div>
+      </div>
+
+      <div class="treat-note">
+        <strong>नोट:</strong> स्त्री एवं पुरुष के सभी गुप्त रोगों का इलाज विश्वास और गोपनीयता के साथ किया जाता है। सही परामर्श के लिए <a href="tel:+919690469871" style="color:#92400e; font-weight:700; text-decoration:underline;">9690469871</a> पर कॉल करें।
+      </div>
+    </div>
+  </section>
+
+  <!-- Special -->
+  <section class="special">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">हमारी खासियत</p>
+        <h2>भरोसेमंद आयुर्वेदिक सेवा</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="special-grid">
+        <div class="special-card">
+          <div class="special-icon">🌿</div>
+          <h3>आयुर्वेदिक देशी दवाई</h3>
+          <p>देशी जड़ी-बूटियों और आयुर्वेदिक पद्धति से उपचार।</p>
+        </div>
+        <div class="special-card">
+          <div class="special-icon">🤝</div>
+          <h3>विश्वास व गोपनीयता</h3>
+          <p>हर रोगी की बात को गोपनीय रखकर सम्मानपूर्वक इलाज।</p>
+        </div>
+        <div class="special-card">
+          <div class="special-icon">👨‍👩‍👧‍👦</div>
+          <h3>स्त्री व पुरुष दोनों का इलाज</h3>
+          <p>स्त्री एवं पुरुष के सभी गुप्त व सामान्य रोगों का उपचार।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-card">
+          <p class="section-label" style="margin-bottom:8px;">परिचय</p>
+          <h3>वैध मनोज कुमार</h3>
+          <p>वैध मनोज कुमार जी आयुर्वेदिक देशी दवाईयों द्वारा विभिन्न रोगों का इलाज करते हैं। यहाँ खाँसी, नज़ला, बवासीर, गठिया, पथरी, गैस, ल्यूकोरिया, बच्चेदानी की गाँठ, गर्भ ठहरने की समस्या तथा स्त्री-पुरुष के गुप्त रोगों का उपचार किया जाता है।</p>
+          <ul class="check-list">
+            <li><span class="check">✔</span><span>आयुर्वेदिक देशी दवाईयों से उपचार</span></li>
+            <li><span class="check">✔</span><span>स्त्री एवं पुरुष दोनों के रोगों का इलाज</span></li>
+            <li><span class="check">✔</span><span>गुप्त रोगों का गोपनीय उपचार</span></li>
+            <li><span class="check">✔</span><span>गजरौला शिव, जिला बिजनौर में सेवा</span></li>
+          </ul>
+        </div>
+        <div class="highlight-box">
+          <div class="big">“आयुर्वेद ही जीवन का आधार —<br>देशी दवा, सही उपचार।”</div>
+          <p>अपनी समस्या बताने में संकोच न करें। उचित परामर्श और आयुर्वेदिक उपचार के लिए संपर्क करें।</p>
+          <div class="highlight-points">
+            <div class="highlight-point"><span class="hp-icon">✦</span><span>समय: <strong>शुक्रवार, सुबह 10:00 बजे - शाम 5:00 बजे</strong></span></div>
+            <div class="highlight-point"><span class="hp-icon">✦</span><span>स्थान: <strong>गजरौला शिव, जिला बिजनौर</strong></span></div>
+            <div class="highlight-point"><span class="hp-icon">✦</span><span>संपर्क: <strong><a href="tel:+919690469871" style="color:#fff7d6; text-decoration:underline;">9690469871</a></strong></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">संपर्क करें</p>
+        <h2>मिलने व परामर्श की जानकारी</h2>
+        <p>इलाज के लिए नीचे दिए गए नंबर पर कॉल करें या सीधे मिलने आएँ।</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>संपर्क विवरण</h3>
+          <div class="day-big">🗓️ शुक्रवार: सुबह 10:00 बजे - शाम 5:00 बजे</div>
+
+          <div class="contact-item">
+            <div class="c-icon">👤</div>
+            <div>
+              <div class="c-label">नाम</div>
+              <div class="c-value">वैध मनोज कुमार</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon">📞</div>
+            <div>
+              <div class="c-label">मोबाइल नंबर</div>
+              <div class="c-value"><a href="tel:+919690469871">9690469871</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon">📍</div>
+            <div>
+              <div class="c-label">पता</div>
+              <div class="c-value">गजरौला शिव, जिला बिजनौर, उत्तर प्रदेश</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon">🕒</div>
+            <div>
+              <div class="c-label">समय</div>
+              <div class="c-value">शुक्रवार, सुबह 10:00 बजे - शाम 5:00 बजे</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon">🌿</div>
+            <div>
+              <div class="c-label">सेवा</div>
+              <div class="c-value">आयुर्वेदिक देशी दवाईयाँ</div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:+919690469871" class="btn btn-primary">📞 कॉल करें</a>
+            <a href="https://wa.me/919690469871?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B5%E0%A5%88%E0%A4%A7%20%E0%A4%AE%E0%A4%A8%E0%A5%8B%E0%A4%9C%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%BF%E0%A4%95%20%E0%A4%89%E0%A4%AA%E0%A4%9A%E0%A4%BE%E0%A4%B0/%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4%20%E0%A4%95%E0%A5%83%E0%A4%AA%E0%A4%AF%E0%A4%BE%20%E0%A4%89%E0%A4%9A%E0%A4%BF%E0%A4%A4%20%E0%A4%B8%E0%A4%AE%E0%A4%AF%20%E0%A4%AC%E0%A4%A4%E0%A4%BE%E0%A4%8F%E0%A4%82%E0%A5%A4" class="btn btn-saffron" target="_blank" rel="noopener">💬 WhatsApp</a>
+          </div>
+
+          <div class="note-box">
+            <strong>सलाह:</strong> मिलने से पहले एक बार फोन पर संपर्क अवश्य कर लें।
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>स्थान</h3>
+          <div class="map-placeholder">
+            <div class="pin">📍</div>
+            <h4>गजरौला शिव, जिला बिजनौर</h4>
+            <p>उत्तर प्रदेश</p>
+            <p style="margin-top:8px; font-size:0.9rem;">समय: <strong style="color:#7a4a10;">शुक्रवार, सुबह 10:00 - शाम 5:00 बजे</strong></p>
+            <a class="btn btn-outline btn-small" style="margin-top:10px;" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E0%A4%97%E0%A4%9C%E0%A4%B0%E0%A5%8C%E0%A4%B2%E0%A4%BE+%E0%A4%B6%E0%A4%BF%E0%A4%B5+%E0%A4%9C%E0%A4%BF%E0%A4%B2%E0%A4%BE+%E0%A4%AC%E0%A4%BF%E0%A4%9C%E0%A4%A8%E0%A5%8C%E0%A4%B0">🗺️ Google Map पर देखें</a>
+          </div>
+
+          <div class="disclaimer">
+            <strong>डिस्क्लेमर:</strong> यहाँ दी गई जानकारी सामान्य परिचय के लिए है। किसी भी गंभीर बीमारी या आपात स्थिति में योग्य डॉक्टर/अस्पताल से तुरंत संपर्क करें। उपचार का परिणाम व्यक्ति की स्थिति के अनुसार अलग हो सकता है।
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">वैध मनोज कुमार</div>
+          <div class="footer-mantra">॥ जय श्री बालाजी महाराज ॥</div>
+          <p class="footer-about">आयुर्वेदिक देशी दवाईयाँ — स्त्री एवं पुरुष के सभी रोगों का विश्वासपूर्वक इलाज।<br>गजरौला शिव, जिला बिजनौर।</p>
+        </div>
+        <div class="footer-col">
+          <h4>संपर्क</h4>
+          <p>📞 <a href="tel:+919690469871" style="color:#fff;">9690469871</a></p>
+          <p>📍 गजरौला शिव, जिला बिजनौर</p>
+          <p>🗓️ शुक्रवार: सुबह 10:00 - शाम 5:00</p>
+        </div>
+        <div class="footer-col">
+          <h4>सेवाएँ</h4>
+          <p>आयुर्वेदिक देशी दवाई</p>
+          <p>स्त्री-पुरुष गुप्त रोग उपचार</p>
+          <p>गर्भ ठहरने का इलाज</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 वैध मनोज कुमार। सर्वाधिकार सुरक्षित।</span>
+        <span>आयुर्वेदिक देशी दवाईयाँ</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating call button -->
+  <a class="call-float" href="tel:+919690469871" aria-label="कॉल करें">
+    <span>📞</span> <span class="hide-mobile">कॉल करें</span>
+  </a>
+
+  <script>
+    // Mobile menu
+    const toggle = document.getElementById('menuToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.textContent = '☰';
+      });
+    });
+  </script>
+</body>
+</html>
